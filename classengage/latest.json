@@ -1,0 +1,9 @@
+{
+  "application": "ClassEngage",
+  "version": "5.0.30",
+  "schema": "5.0.23",
+  "package": "https://ryandlarkin.github.io/app-releases/classengage/Engage-B2901-Upgrade.zip",
+  "sha256": "5c2f8babc96665a9baea093b6456dddb4e1811ca10de62108f266dfe402084da",
+  "bytes": 596990,
+  "notes": "Beta 2.9.0.1: GitHub Pages online updates with verified preview and password-free installation for locally authenticated administrators. No schema changes."
+}
