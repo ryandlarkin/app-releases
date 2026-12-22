@@ -1,0 +1,8 @@
+{
+  "application": "Trail",
+  "schema": "2",
+  "version": "2.4.1",
+  "package": "https://ryandlarkin.github.io/app-releases/trail/Trail-2.4.1-Upgrade.zip",
+  "sha256": "bf1fdfaca7fb66fef6189ea434f11be1a03fbd3b1c5d8171027236a032156069",
+  "notes": "Install and roll back using your signed-in owner session."
+}
