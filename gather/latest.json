@@ -1,0 +1,13 @@
+{
+  "application": "Gather",
+  "schema": 2,
+  "version": "2.0.0-rc.2.20",
+  "from": [
+    "2.0.0-rc.2.18",
+    "2.0.0-rc.2.19"
+  ],
+  "package": "https://ryandlarkin.github.io/app-releases/gather/Gather-RC2.20-Upgrade.zip",
+  "sha256": "e9efa2969e8fc8ce742e97f45b8b72f9c36039e2723f69832e1e905c11d5153d",
+  "manifestSha256": "c87e3a456a6d2a34549539e631353baa6353d7df0465b6b72257e4693e8686e2",
+  "notes": "Support the Gather release folder hosted on GitHub Pages."
+}
