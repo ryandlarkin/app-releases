@@ -1,8 +1,8 @@
 {
   "application": "Trail",
   "schema": "2",
-  "version": "2.4.1",
-  "package": "https://ryandlarkin.github.io/app-releases/trail/Trail-2.4.1-Upgrade.zip",
-  "sha256": "bf1fdfaca7fb66fef6189ea434f11be1a03fbd3b1c5d8171027236a032156069",
-  "notes": "Install and roll back using your signed-in owner session."
+  "version": "2.4.2",
+  "package": "https://ryandlarkin.github.io/app-releases/trail/Trail-2.4.2-Upgrade.zip",
+  "sha256": "3eab6491338b494cd25a1d7ceef88baac0cd7fd19d898d98e337702a692cc2a4",
+  "notes": "Keeps a verified update preview available after a temporary install refusal and shows both versions in the preview."
 }
